@@ -1,4 +1,4 @@
-package Storage;
+package store;
 
 import enums.Brand;
 import product.Product;
@@ -8,17 +8,17 @@ import java.util.Collection;
 import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
-public class InMemoryStorage {
-    private static volatile InMemoryStorage instance = null ;
+public class InMemoryStore {
+    private static volatile InMemoryStore instance = null ;
     private final ConcurrentHashMap<ProductKey, Product> productMap ;
-    private  InMemoryStorage(){
+    private InMemoryStore(){
        productMap = new ConcurrentHashMap<>();
     }
-    public static InMemoryStorage getInstance(){
+    public static InMemoryStore getInstance(){
         if(instance == null){
-            synchronized (InMemoryStorage.class){
+            synchronized (InMemoryStore.class){
                 if(instance== null){
-                    instance = new InMemoryStorage();
+                    instance = new InMemoryStore();
                 }
             }
         }

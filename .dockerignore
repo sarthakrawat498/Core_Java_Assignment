@@ -1,0 +1,38 @@
+# Maven build artifacts
+target/
+!target/*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Test output
+test-output/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation (not needed in container)
+*.md
+!README.md
+
+# Build output
+out/
+build/
+
+# Library directory (dependencies will be downloaded by Maven)
+lib/
+
+# Test files (included separately)
+# test/
+

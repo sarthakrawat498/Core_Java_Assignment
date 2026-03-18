@@ -1,6 +1,6 @@
 package product;
 
-import Storage.ProductKey;
+import store.ProductKey;
 import enums.Brand;
 import enums.Type;
 

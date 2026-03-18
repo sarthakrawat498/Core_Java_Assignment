@@ -1,4 +1,4 @@
-package Storage;
+package store;
 
 import enums.Brand;
 import java.util.Objects;
